@@ -98,12 +98,32 @@ This **Community Revived** version supercharges the original vision with modern 
 
 ## 🚀 Installation & Setup
 
+### Marketplace (Home Assistant 2026.11 and newer, recommended)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=Nova-Conversation&category=integration)
+
+1. In Home Assistant, go to **Settings > Marketplace** and search for **Nova Conversation** (or use the button above).
+2. Open it and select **Install**. The setup starts right away, no restart needed.
+
+> **Not in the Marketplace catalog yet?** Nova Conversation is not in the HACS default list yet, so it does not show up in the Marketplace search. Until it is, select **Add from link** in the upper-right corner of the Marketplace, enter `https://github.com/DonTranQuiL/Nova-Conversation`, select **Add**, then open Nova Conversation and select **Install**.
+
+### HACS (Home Assistant before 2026.11)
+
+1.  In **HACS**, click the three dots (⋮) in the top right → **Custom repositories**, paste `https://github.com/DonTranQuiL/Nova-Conversation` with category **Integration** and click **Add**.
+2.  Search for **Nova Conversation**, click **Download** and restart Home Assistant.
+3.  Go to **Settings > Devices & Services > Add Integration** and search for **Nova Conversation**.
+
+### Manual
+
 1.  Copy the `nova_conversation` folder into your `custom_components` directory.
 2.  Restart Home Assistant.
 3.  Go to **Settings > Devices & Services > Add Integration**.
 4.  Search for **Nova Conversation**.
-5.  Enter your **API Key** and **Base URL** (defaults to `https://api.openai.com/v1`).
-6.  Go to the integration **Configure** menu. Uncheck "Recommended" and click submit to reveal the advanced options, including the dynamic model dropdown!
+
+### Setup
+
+1.  Enter your **API Key** and **Base URL** (defaults to `https://api.openai.com/v1`).
+2.  Go to the integration **Configure** menu. Uncheck "Recommended" and click submit to reveal the advanced options, including the dynamic model dropdown!
 
 ---
 
